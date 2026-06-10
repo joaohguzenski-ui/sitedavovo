@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas da Vovó</title>
+    <style>
+        /* Configurações Gerais - Corpo com Fundo Bege Claro */
+        body {
+            background-color: #fcf8f2;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+
+        /* HEADER - Fundo Castanho Escuro */
+        header {
+            background-color: #7a431d;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+
+        header h1 {
+            margin: 0 0 15px 0;
+            font-size: 2.5rem;
+        }
+
+
+        /* NAV - Links de Navegação */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+
+        nav a:hover {
+            color: #ffca99;
+        }
+
+
+        /* MAIN - Contêiner Branco com Borda Suave e Sombra */
+        main {
+            background-color: #ffffff;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+
+        h2 {
+            color: #7a431d;
+            border-bottom: 2px solid #f2e6d9;
+            padding-bottom: 10px;
+        }
+
+
+        h3 {
+            color: #542e14;
+            font-size: 1.5rem;
+            margin-top: 20px;
+        }
+
+
+        .img-bolo {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+
+
+        /* SECTION INGREDIENTES - Fundo Amarelo Claro */
+        .ingredientes {
+            background-color: #fff5eb;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 25px 0;
+        }
+
+
+        .ingredientes h4 {
+            color: #7a431d;
+            margin-top: 0;
+        }
+
+
+        /* SECTION PREPARO - Borda Marrom Grossa na Esquerda */
+        .preparo {
+            border-left: 5px solid #7a431d;
+            padding-left: 20px;
+            margin: 25px 0;
+        }
+
+
+        .preparo h4 {
+            color: #7a431d;
+            margin-top: 0;
+        }
+
+
+        ol li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+
+        /* Seção de Mídia e Links */
+        .midia-container {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+
+        video {
+            max-width: 100%;
+            border-radius: 6px;
+        }
+
+
+        .btn-mais-receitas {
+            display: inline-block;
+            margin-top: 20px;
+            background-color: #7a431d;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+
+        .btn-mais-receitas:hover {
+            background-color: #542e14;
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <h1>Receitas da Vovó</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#receitas">Receitas</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <h2>Receita em Destaque</h2>
+        <h3>Bolo de Chocolate</h3>
+        <p>Um bolo fofinho e fácil de fazer.</p>
+       
+        <img class="img-bolo"
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZC4HwSIoAbto3PmEL-h8RXoDiRwEz8gZ-_A&s"
+             alt="Um bolo de chocolate caseiro coberto com calda de chocolate brilhante e granulado"
+             width="224"
+             height="225">
+
+
+        <section class="ingredientes">
+            <h4>Ingredientes</h4>
+            <ul>
+                <li>Farinha</li>
+                <li>Açúcar</li>
+                <li>Leite</li>
+                <li>Ovos</li>
+                <li>Chocolate</li>
+            </ul>
+        </section>
+
+
+        <section class="preparo">
+            <h4>Modo de Preparo</h4>
+            <ol>
+                <li>Em uma tigela, coloque 3 ovos, 1 e meia xícara de chá de açúcar, meia xícara de chá de óleo, 1 xícara de chá de chocolate em pó e 2 xícaras de chá de farinha de trigo. Misture delicadamente os ingredientes.</li>
+                <li>Em seguida, adicione 1 xícara de chá de água quente, 1 colher de sopa de fermento em pó e bata até ficar homogêneo.</li>
+                <li>Transfira a massa para uma forma untada e enfarinhada com uma mistura de farinha de trigo e chocolate em pó.</li>
+                <li>Leve para assar em forno preaquecido a 180°C por 40 minutos.</li>
+            </ol>
+        </section>
+
+
+        <hr style="border: 0; border-top: 1px solid #f2e6d9; margin: 30px 0;">
+
+
+        <div class="midia-container">
+            <audio controls muted loop>
+                <source src="YTDown_YouTube_Gameoverse-End-Credits-LYRIC-VIDEO-from-_Media_XpdZEt8rPk_009_128k.mp3" type="audio/mpeg">
+                <source src="YTDown_YouTube_Gameoverse-End-Credits-LYRIC-VIDEO-from-_Media_XpdZEt8rPk_009_128k.wav" type="audio/wav">
+                Seu navegador não suporta áudio HTML5.
+            </audio>
+
+
+            <video controls muted loop playsinline width="640" poster="poster.jpg">
+                <source src="YTDown_YouTube_Cutting-my-Red-Dead-Redemption-II-Birthd_Media_7iLZ5LSBgn4_001_1080p.mp4" type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
+                <source src="YTDown_YouTube_Cutting-my-Red-Dead-Redemption-II-Birthd_Media_7iLZ5LSBgn4_001_1080p.webm" type='video/webm; codecs="vp9, vorbis"'>
+                <p>Seu navegador não suporta vídeo. <a href="YTDown_YouTube_Cutting-my-Red-Dead-Redemption-II-Birthd_Media_7iLZ5LSBgn4_001_1080p.mp4">Baixar o vídeo</a>.</p>
+            </video>
+        </div>
+
+
+        <div style="text-align: center;">
+            <a href="https://receitas.globo.com/tipos-de-prato/bolos/bolo-de-chocolate-facil.ghtml" target="_blank" rel="noopener noreferrer" class="btn-mais-receitas">Ver mais receitas</a>
+        </div>
+    </main>
+
+
+</body>
+</html>
+
+
+
+
+
